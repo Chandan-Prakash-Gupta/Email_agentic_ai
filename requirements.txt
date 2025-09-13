@@ -1,0 +1,11 @@
+streamlit
+google-generativeai
+python-docx
+PyMuPDF
+python-dotenv
+email-validator
+PyPdf2
+SendGrid
+pytesseract
+pdf2image
+pillow
